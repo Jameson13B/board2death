@@ -1,0 +1,78 @@
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 8vw, 5rem);
+  font-weight: 700;
+  margin: 0 0 2rem 0;
+  letter-spacing: -0.04em;
+  background: linear-gradient(to right, var(--text-color), var(--text-muted));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  line-height: 1;
+}
+
+.titleAccent {
+  color: var(--neon-pink);
+  background: none;
+  -webkit-text-fill-color: var(--neon-pink);
+  text-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.description {
+  font-size: 1.125rem;
+  color: var(--text-muted);
+  max-width: 60ch;
+  font-weight: 400;
+}
+
+.highlight {
+  color: var(--neon-cyan);
+  font-weight: 600;
+}
+
+.calendarLink {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-display);
+  font-weight: 500;
+  color: var(--bg-color);
+  background-color: var(--neon-lime);
+  padding: 0 0.6em;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  margin: 0 0.2em;
+  box-shadow: 0 0 0 rgba(204, 255, 0, 0);
+}
+
+.calendarLink:hover {
+  transform: translateY(-1px);
+  color: var(--bg-color);
+  box-shadow: 0 4px 15px rgba(204, 255, 0, 0.4);
+  background-color: var(--neon-pink);
+}
+
+.footer {
+  margin-top: 4rem;
+  padding-top: 2rem;
+  border-top: 1px solid #222;
+  font-size: 0.875rem;
+  color: #555;
+  font-family: var(--font-display);
+}
